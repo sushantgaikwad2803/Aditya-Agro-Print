@@ -7,7 +7,7 @@ import {
   faUsers,
   faGlobe,
   faCalendarCheck,
-  faCertificate,
+  // faCertificate,
   faCog,
   faClock,
   faBullseye,
@@ -67,11 +67,11 @@ const HERO_SLIDES: HeroSlide[] = [
 ];
 
 const STATS: Stat[] = [
-  { icon: faTrophy, value: "15+ Years", label: "Industry Expertise" },
-  { icon: faUsers, value: "100+ Years", label: "Combined Leadership Experience" },
-  { icon: faGlobe, value: "50+ Countries", label: "Global Reach" },
+  { icon: faTrophy, value: "25+ Years", label: "Industry Expertise" },
+  { icon: faUsers, value: "50+ Years", label: "Combined Leadership Experience" },
+  { icon: faGlobe, value: "100+ Clients", label: "Happy Clients" },
   { icon: faCalendarCheck, value: "~15 Days", label: "Typical Lead Time" },
-  { icon: faCertificate, value: "ISO | BRC | FDA", label: "Certified" },
+  // { icon: faCertificate, value: "ISO | BRC | FDA", label: "Certified" },
 ];
 
 const PRODUCTS: Product[] = [
@@ -88,7 +88,7 @@ const WHY_CHOOSE: Feature[] = [
   { icon: faCog, title: "Deep Technical Expertise", description: "Decades of hands-on packaging experience delivering high-performance solutions.", tag: "Expertise" },
   { icon: faClock, title: "Reliable Turnaround", description: "Efficient processes ensuring consistent and on-time delivery every time.", tag: "Efficiency" },
   { icon: faBullseye, title: "Customised Solutions", description: "Packaging structures engineered to meet specific product and market needs.", tag: "Tailored" },
-  { icon: faShieldAlt, title: "Certified & Compliant", description: "Fully aligned with global quality, safety, and regulatory standards.", tag: "Quality" },
+  { icon: faShieldAlt, title: "Certified & Compliant", description: "Fully aligned with quality, safety, and regulatory standards.", tag: "Quality" },
 ];
 
 const INDUSTRIES: Industry[] = [
@@ -345,7 +345,7 @@ export default function Home() {
             <div className="about-text">
               <p>
                 Aditya Agro Print Ind is a flexible packaging solutions partner
-                combining deep technical expertise with global sourcing
+                combining deep technical expertise with sourcing
                 capabilities. We design and deliver packaging that optimises
                 performance, enhances shelf presence, and meets evolving
                 regulatory and sustainability standards.
@@ -358,12 +358,12 @@ export default function Home() {
                   </span>
                   <span>Technical Expertise</span>
                 </div>
-                <div className="about-feature">
+                {/* <div className="about-feature">
                   <span className="icon" aria-hidden="true"> 
                     <FontAwesomeIcon icon={faGlobe} />
                   </span>
                   <span>Global Execution</span>
-                </div>
+                </div> */}
                 <div className="about-feature">
                   <span className="icon" aria-hidden="true">
                     <FontAwesomeIcon icon={faClipboardList} />

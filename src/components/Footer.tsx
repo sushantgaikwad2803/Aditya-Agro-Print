@@ -3,12 +3,12 @@ import { useState } from "react";
 import type { FormEvent } from "react";
 import { Link } from "react-router-dom";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import {
-  faFacebookF,
-  faInstagram,
-  faLinkedinIn,
-  faYoutube,
-} from "@fortawesome/free-brands-svg-icons";
+// import {
+//   faFacebookF,
+//   faInstagram,
+//   faLinkedinIn,
+//   faYoutube,
+// } from "@fortawesome/free-brands-svg-icons";
 import {
   faLocationDot,
   faPhone,
@@ -24,18 +24,18 @@ import "./Footer.css";
    SOCIAL LINKS
    ============================================================ */
 
-interface SocialLink {
-  name: string;
-  href: string;
-  icon: IconDefinition;
-}
+// interface SocialLink {
+//   name: string;
+//   href: string;
+//   icon: IconDefinition;
+// }
 
-const socialLinks: SocialLink[] = [
-  { name: "Facebook", href: "https://facebook.com", icon: faFacebookF },
-  { name: "Instagram", href: "https://instagram.com", icon: faInstagram },
-  { name: "LinkedIn", href: "https://linkedin.com", icon: faLinkedinIn },
-  { name: "YouTube", href: "https://youtube.com", icon: faYoutube },
-];
+// const socialLinks: SocialLink[] = [
+//   { name: "Facebook", href: "https://facebook.com", icon: faFacebookF },
+//   { name: "Instagram", href: "https://instagram.com", icon: faInstagram },
+//   { name: "LinkedIn", href: "https://linkedin.com", icon: faLinkedinIn },
+//   { name: "YouTube", href: "https://youtube.com", icon: faYoutube },
+// ];
 
 /* ============================================================
    QUICK LINKS
@@ -145,12 +145,12 @@ export default function Footer() {
             </div>
 
             <p>
-              A flexible packaging supplier serving customers globally across
+              A flexible packaging supplier serving customers across
               diverse industries — retail, food service, industrial, and
               hospitality sectors.
             </p>
 
-            <div className="footer-social">
+            {/* <div className="footer-social">
               {socialLinks.map((s) => (
                 <a
                   key={s.name}
@@ -162,7 +162,7 @@ export default function Footer() {
                   <FontAwesomeIcon icon={s.icon} aria-hidden="true" />
                 </a>
               ))}
-            </div>
+            </div> */}
           </div>
 
           {/* ---------- QUICK LINKS ---------- */}

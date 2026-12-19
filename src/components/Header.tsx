@@ -19,13 +19,14 @@ interface NavItem {
 
 const navItems: NavItem[] = [
   { label: "Home", to: "/" },
+  { label: "About Us", to: "/about" },
   {
     label: "Products",
     to: "/products",
-    children: [
-      { label: "Packaging Solutions", to: "/products" },
-      { label: "Agro Commodities", to: "/agro" },
-    ],
+    // children: [
+    //   { label: "Packaging Solutions", to: "/products" },
+    //   { label: "Agro Commodities", to: "/agro" },
+    // ],
   },
   {
     label: "Capabilities",
@@ -44,7 +45,6 @@ const navItems: NavItem[] = [
   },
   { label: "Services", to: "/services" },
   { label: "Sustainability", to: "/sustainability" },
-  { label: "About Us", to: "/about" },
 ];
 
 export default function Header() {

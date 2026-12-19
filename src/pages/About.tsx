@@ -78,7 +78,7 @@ const detailBlocks: DetailBlock[] = [
       "Accessing advanced manufacturing capabilities when required",
     ],
     image:
-      "https://res.cloudinary.com/aewdi5ja/image/upload/v1792142036/about1.png",
+      "https://www.aps-printers.com/wp-content/uploads/2024/10/packaging-label.jpg",
     imagePosition: "left",
   },
   {
@@ -122,7 +122,7 @@ const detailBlocks: DetailBlock[] = [
 const whyChoose: WhyItem[] = [
   {
     icon: "M12 2a10 10 0 100 20 10 10 0 000-20z M12 6v6l4 2",
-    title: "15+ years of industry experience",
+    title: "25+ years of industry experience",
     description:
       "Providing expertise and proven solutions for over three decades",
   },
@@ -133,7 +133,7 @@ const whyChoose: WhyItem[] = [
   },
   {
     icon: "M12 2a10 10 0 100 20 10 10 0 000-20z M2 12h20 M12 2c3 3 3 17 0 20 M12 2c-3 3-3 17 0 20",
-    title: "Global sourcing with controlled quality",
+    title: "sourcing with controlled quality",
     description: "Leveraging a worldwide network of trusted suppliers",
   },
   {
@@ -184,7 +184,7 @@ const About = () => {
             <p className="about-hero-description">
               Aditya Agro Print is a flexible packaging partner serving
               industries across food, retail, industrial, and hospitality
-              sectors. We combine material expertise, global sourcing, and
+              sectors. We combine material expertise, sourcing, and
               process control to deliver packaging that performs at scale.
             </p>
           </div>
@@ -211,17 +211,17 @@ const About = () => {
                 Three decades of packaging expertise.
               </h2>
               <p className="about-lead">
-                Aditya Agro Print is a flexible packaging supplier serving customers
-                globally across diverse industries, including retail, food
+                Aditya Agro Print is a flexible packaging supplier and manufacturing serving customers
+                across diverse industries, including retail, food
                 service, industrial, and hospitality sectors.
               </p>
 
               <hr className="about-divider" />
 
               <p className="about-lead">
-                With over 15 years of hands-on experience in the packaging
+                With over 25 years of hands-on experience in the packaging
                 industry, our team has been directly involved in manufacturing
-                operations supplying global brands.
+                operations supplying brands.
               </p>
               <p className="about-lead">
                 This strong foundation enables us to deliver packaging
@@ -232,7 +232,7 @@ const About = () => {
 
               <div className="about-badges">
                 <div className="about-badge">
-                  <span className="badge-value">15+ Years</span>
+                  <span className="badge-value">25+ Years</span>
                   <span className="badge-label">Industry Experience</span>
                 </div>
                 <div className="about-badge">
